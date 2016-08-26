@@ -7,23 +7,21 @@
         * [Java JDK 8](#java-jdk-8)
         * [Eclipse Neon](eclipse-neon)
     * Lab 1: hello world!
-<br \>
-<br \>
-<br \>
-<br \>
-<br \>
-<br \>
-<br \>
-<br \>
-<br \>
-<br \>
-<br \>
-<br \>
-<br \>
-<br \>
-<br \>
-<br \>
-<br \>
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+
 ## instalation
 ## java jdk 8
     * Download Java JDK 8 at:
