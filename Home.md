@@ -7,7 +7,7 @@
         * [Java JDK 8](#java-jdk-8)
         * [Eclipse Neon](#eclipse-neon)
     * Labs 
-        * [I](#i:-a-new-hello-world-project): 
+        * [I](#i/:-a-new-hello-world-project): 
             * Creating a new project
             * hello world!
 <br />
