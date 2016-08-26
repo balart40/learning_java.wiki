@@ -7,7 +7,9 @@
         * [Java JDK 8](#java-jdk-8)
         * [Eclipse Neon](#eclipse-neon)
     * Labs 
-        * I: hello world!
+        * I: 
+            * Creating a new project
+            * hello world!
 <br />
 <br />
 <br />
@@ -39,5 +41,15 @@
     * ![](https://github.com/balart40/learning_java/blob/master/images/installer.png)
     * After selecting the IDE that suits best for you the installation progress bar will prompt as shown below
     * ![](https://github.com/balart40/learning_java/blob/master/images/install_progress.png)
+    * After that it will request you for a workspace directory, choose a convenient one
+    * ![](https://github.com/balart40/learning_java/blob/master/images/workspace.png)
     * After that get rid of the welcome/tips message and you should see the IDE of Eclipse with nothing
     * ![](https://github.com/balart40/learning_java/blob/master/images/eclipse_ide_raw_noting.png)
+<br />
+## I
+* Creating a new project: Hello World!
+    * First click in File->New->Project
+    * ![](https://github.com/balart40/learning_java/blob/master/images/creating_new_project.png)
+    * Then select the type of project, in this case java
+    * ![](https://github.com/balart40/learning_java/blob/master/images/defining_project.png)
+    * 
