@@ -7,7 +7,7 @@
         * [Java JDK 8](#java-jdk-8)
         * [Eclipse Neon](#eclipse-neon)
     * Labs 
-        * [I: creating a new hello world project](#i\:-a-new-hello-world-project): 
+        * [1: creating a new hello world project](#1:-a-new-hello-world-project): 
             * Creating a new project
             * hello world!
 <br />
@@ -48,7 +48,7 @@
     * ![](https://github.com/balart40/learning_java/blob/master/images/eclipse_ide_raw_noting.png)
 <br />
 
-## i: a new hello world project
+## 1 a new hello world project
 * Creating a new project: Hello World!
     * First click in File->New->Project
     * ![](https://github.com/balart40/learning_java/blob/master/images/creating_new_project.png)
