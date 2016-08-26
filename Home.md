@@ -5,7 +5,7 @@
 * Site Map
     * Instalation
         * [Java JDK 8](#java-jdk-8)
-        * [Eclipse Neon](eclipse-neon)
+        * [Eclipse Neon](#eclipse-neon)
     * Lab 1: hello world!
 <br />
 <br />
