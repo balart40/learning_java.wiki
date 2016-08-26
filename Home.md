@@ -7,7 +7,7 @@
         * [Java JDK 8](#java-jdk-8)
         * [Eclipse Neon](#eclipse-neon)
     * Labs 
-        * I: 
+        * [I](#i): 
             * Creating a new project
             * hello world!
 <br />
@@ -33,6 +33,7 @@
     * https://docs.oracle.com/javase/8/docs/technotes/guides/install/mac_jdk.html#CHDBADCG
 
 <br \> 
+
 ## eclipse neon
 * Download at:
     * https://www.eclipse.org/downloads/
@@ -46,7 +47,8 @@
     * After that get rid of the welcome/tips message and you should see the IDE of Eclipse with nothing
     * ![](https://github.com/balart40/learning_java/blob/master/images/eclipse_ide_raw_noting.png)
 <br />
-## I
+
+## i
 * Creating a new project: Hello World!
     * First click in File->New->Project
     * ![](https://github.com/balart40/learning_java/blob/master/images/creating_new_project.png)
