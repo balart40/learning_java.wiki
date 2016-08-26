@@ -6,7 +6,8 @@
     * Instalation
         * [Java JDK 8](#java-jdk-8)
         * [Eclipse Neon](#eclipse-neon)
-    * Lab 1: hello world!
+    * Labs 
+        * I: hello world!
 <br />
 <br />
 <br />
@@ -33,3 +34,6 @@
 ## eclipse neon
 * Download at:
     * https://www.eclipse.org/downloads/
+* Installation of Eclipse:
+    * After downloaded eclipse you will run the app and it will give you a set of choices of what eclipse IDE you want to install
+    * 
