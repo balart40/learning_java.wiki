@@ -37,3 +37,7 @@
 * Installation of Eclipse:
     * After downloaded eclipse you will run the app and it will give you a set of choices of what eclipse IDE you want to install
     * ![](https://github.com/balart40/learning_java/blob/master/images/installer.png)
+    * After selecting the IDE that suits best for you the installation progress bar will prompt as shown below
+    * ![](https://github.com/balart40/learning_java/blob/master/images/install_progress.png)
+    * After that get rid of the welcome/tips message and you should see the IDE of Eclipse with nothing
+    * ![](https://github.com/balart40/learning_java/blob/master/images/eclipse_ide_raw_noting.png)
