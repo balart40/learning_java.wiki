@@ -51,7 +51,25 @@
 ## 1 a new hello world project
 * Creating a new project: Hello World!
     * First click in File->New->Project
-    * ![](https://github.com/balart40/learning_java/blob/master/images/creating_new_project.png)
+    * ![](https://github.com/balart40/learning_java/blob/master/images/creating_new_java_project.png)
     * Then select the type of project, in this case java
     * ![](https://github.com/balart40/learning_java/blob/master/images/defining_project.png)
-    * 
+    * After clicking finish you should have the project template created
+    * ![](https://github.com/balart40/learning_java/blob/master/images/project_created_raw.png)
+    * Now for our first program we will need to create a class therefore
+    * Click on File->New->Class
+    * ![](https://github.com/balart40/learning_java/blob/master/images/create_a_new_class.png)
+    * Configure the class as shown below
+    * ![](https://github.com/balart40/learning_java/blob/master/images/defining_new_class.png)
+    * And now a code template will be generated now we only need to add the following line in the main code
+```java
+System.out.println("Hellow World take me to your leader, you base belong to us");
+```
+    * Which should see like this
+    * ![](https://github.com/balart40/learning_java/blob/master/images/line_coded.png)
+    * Click on the run icon
+    * ![](https://github.com/balart40/learning_java/blob/master/images/run_icon.png)
+    * A messsage will prompt click ok
+    * ![](https://github.com/balart40/learning_java/blob/master/images/message_run.png)
+    * Finally you will see at the bottom java console your program run results 
+    * ![](https://github.com/balart40/learning_java/blob/master/images/program_ran.png)
