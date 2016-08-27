@@ -65,8 +65,7 @@
 ```java
 System.out.println("Hellow World take me to your leader, you base belong to us");
 ```
-
-    * Which should see like this
+* Which should see like this
     * ![](https://github.com/balart40/learning_java/blob/master/images/line_coded.png)
     * Click on the run icon
     * ![](https://github.com/balart40/learning_java/blob/master/images/run_icon.png)
