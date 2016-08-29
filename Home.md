@@ -14,6 +14,7 @@
             * [ERROR MESSAGE](#error-message-dialog-box)
             * [OUTPUT MESSAGE](#output-message-box)
             * [INPUT MESSAGE](#input-message-box)
+            * [PLAYING WITH MESSAGE BOXES, STRINGS and BASIC ARITHMETICS](#playing-with-message-boxes-and-strings-and-basic-arithmetics)
 <br />
 <br />
 <br />
@@ -202,4 +203,47 @@ public class InputDialogBox {
 * If everything ran you will be prompted with two windows one requesting your input and the other showing the input provided
     * ![](https://github.com/balart40/learning_java/blob/master/images/input_message_box.png)
     * ![](https://github.com/balart40/learning_java/blob/master/images/output_of_input_messagebox.png)
+<br \>
+
+## playing with message boxes and strings and basic arithmetics
+## input message box
+* We will provide you the code, and basic instruction to create an input message dialog box
+    * Below an example that can be found also in the github repo [here](https://github.com/balart40/learning_java/blob/master/basics/practice_one.java)
+    * Create a class and add the following code
+```java
+import javax.swing.JOptionPane;
+
+public class PracticeOne {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		// Arguments description
+		// First
+		//     Component: Visual Component can be left in Null  
+		//     message: string
+		//     title:   string this goes in the dialog box title
+		//     message_type: int 
+		//         -1: PLAIN_MESSAGE     
+		//          0: ERROR_MESSAGE
+		//          1: INFORMATION_MESSAGE
+		//          2: WARNING_MESSAGE
+		//          3: QUESTION_MESSAGE
+		// the fourth parameter could be let as 0 as well
+		String name = JOptionPane.showInputDialog(null,"Provide your name:", "input required",-1);
+		
+		JOptionPane.showMessageDialog(null, "the name provided in upper case is " +name.toUpperCase()+"\nthe name provided in lower case is "+name.toLowerCase(), "INPUT RESULT", 1);
+		
+		String year = JOptionPane.showInputDialog(null,"Provide your year of birth: ", "input required",-1);
+		int yearint = Integer.parseInt(year);
+				
+		JOptionPane.showMessageDialog(null, "you could have "+(2016-yearint)+" or "+(2016-yearint-1)+" years", "INPUT RESULT", 1);
+	}
+
+}
+```
+* If everything ran you will be prompted with two windows one requesting your input and the other showing the input provided
+    * ![](https://github.com/balart40/learning_java/blob/master/images/input_box_practice_one.png)
+    * ![](https://github.com/balart40/learning_java/blob/master/images/output_box_practice_one.png)
+    * ![](https://github.com/balart40/learning_java/blob/master/images/input_year_practice_one.png)
+    * ![](https://github.com/balart40/learning_java/blob/master/images/output_year_practice_one.png)
 <br \>
