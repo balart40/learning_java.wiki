@@ -54,6 +54,8 @@
     * ![](https://github.com/balart40/learning_java/blob/master/images/creating_new_java_project.png)
     * Then select the type of project, in this case java
     * ![](https://github.com/balart40/learning_java/blob/master/images/defining_project.png)
+    * Then configure the project as shown below
+    * ![](https://github.com/balart40/learning_java/blob/master/images/defining_javaproject.png)
     * After clicking finish you should have the project template created
     * ![](https://github.com/balart40/learning_java/blob/master/images/project_created_raw.png)
     * Now for our first program we will need to create a class therefore
