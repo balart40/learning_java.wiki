@@ -11,7 +11,7 @@
             * Creating a new project
             * hello world!
         * [2: message dialog boxes](#message-dialog-boxes)
-            * ERROR MESSAGE
+            * [ERROR MESSAGE](#error-message-dialog-box)
 <br />
 <br />
 <br />
@@ -97,8 +97,31 @@ import javax.swing.JOptionPane;
                *  1: INFORMATION_MESSAGE
                *  2: WARNING_MESSAGE
                *  3: QUESTION_MESSAGE
-    * Below an example that can be found also in the github repo [here]()
+<br \>
+
+## error message dialog box
+    * Below an example that can be found also in the github repo [here](https://github.com/balart40/learning_java/blob/master/basics/dialog_message_box.java)
     * Create a class then in the main code provide the following code
 ```java
+import javax.swing.JOptionPane;
+public class MessageDialog {
 
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		// Arguments description
+		// First
+		//     Component: Visual Component can be left in Null  
+		//     message: string
+		//     title:   string this goes in the dialog box title
+		//     message_type: int 
+		//         -1: PLAIN_MESSAGE     
+		//          0: ERROR_MESSAGE
+		//          1: INFORMATION_MESSAGE
+		//          2: WARNING_MESSAGE
+		//          3: QUESTION_MESSAGE
+		// the fourth parameter could be let as 0 as well
+		JOptionPane.showMessageDialog(null, "División entre cero", "Error aritmético", JOptionPane.ERROR_MESSAGE);
+	}
+
+}
 ```
