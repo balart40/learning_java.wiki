@@ -12,6 +12,7 @@
             * hello world!
         * [2: message dialog boxes](#message-dialog-boxes)
             * [ERROR MESSAGE](#error-message-dialog-box)
+            * [OUTPUT MESSAGE](#output-message-box)
 <br />
 <br />
 <br />
@@ -129,3 +130,39 @@ public class MessageDialog {
 
 * After running the class code you should get something as shown below
     * ![](https://github.com/balart40/learning_java/blob/master/images/arithmetic_error.png)
+<br \>
+
+## output message box
+* We will provide you the code, and basic instruction to create a error message dialog box
+    * Below an example that can be found also in the github repo [here](https://github.com/balart40/learning_java/blob/master/basics/output_dialog_box.java)
+    * Create a class and add the following code
+```java
+import javax.swing.JOptionPane;
+
+public class OutputDialogBox {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		// Arguments description
+		// First
+		//     Component: Visual Component can be left in Null  
+		//     message: string
+		//     title:   string this goes in the dialog box title
+		//     message_type: int 
+		//         -1: PLAIN_MESSAGE     
+		//          0: ERROR_MESSAGE
+		//          1: INFORMATION_MESSAGE
+		//          2: WARNING_MESSAGE
+		//          3: QUESTION_MESSAGE
+		// the fourth parameter could be let as 0 as well
+		double PI = 3.1416;
+		double radius = 9.5;
+		String message = "Radius = " + radius + "\n" + "Area = "+ (PI * radius * radius);
+		JOptionPane.showMessageDialog(null, message, "Error aritmético", JOptionPane.ERROR_MESSAGE);
+	}
+
+}
+```
+* After running the class code you should get something as shown below
+    * ![](https://github.com/balart40/learning_java/blob/master/images/output_message.png)
+<br \>
