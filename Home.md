@@ -171,6 +171,8 @@ public class OutputDialogBox {
 ## input message box
 * We will provide you the code, and basic instruction to create an input message dialog box
     * Below an example that can be found also in the github repo [here](https://github.com/balart40/learning_java/blob/master/basics/input_message_box.java)
+    * TO know more about the input message box you can go to the link shown below
+        * https://docs.oracle.com/javase/7/docs/api/javax/swing/JOptionPane.html
     * Create a class and add the following code
 ```java
 import javax.swing.JOptionPane;
@@ -197,3 +199,6 @@ public class InputDialogBox {
 
 }
 ```
+* If everything ran you will be prompted with two windows one requesting your input and the other showing the input provided
+    * ![](https://github.com/balart40/learning_java/blob/master/images/input_message_box.png)
+    * ![](https://github.com/balart40/learning_java/blob/master/images/output_of_input_messagebox.png)
