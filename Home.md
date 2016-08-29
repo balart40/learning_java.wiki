@@ -206,7 +206,6 @@ public class InputDialogBox {
 <br \>
 
 ## playing with message boxes and strings and basic arithmetics
-## input message box
 * We will provide you the code, and basic instruction to create an input message dialog box
     * Below an example that can be found also in the github repo [here](https://github.com/balart40/learning_java/blob/master/basics/practice_one.java)
     * Create a class and add the following code
