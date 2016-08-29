@@ -10,7 +10,7 @@
         * [1: creating a new hello world project](#1-a-new-hello-world-project): 
             * Creating a new project
             * hello world!
-        * [2:MESSAGE DIALOG BOXES](#message-dialog-boxes)
+        * [2: message dialog boxes](#message-dialog-boxes)
             * ERROR MESSAGE
 <br />
 <br />
