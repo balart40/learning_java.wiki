@@ -126,3 +126,6 @@ public class MessageDialog {
 
 }
 ```
+
+* After running the class code you should get something as shown below
+    * ![](https://github.com/balart40/learning_java/blob/master/images/arithmetic_error.png)
