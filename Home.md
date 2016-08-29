@@ -202,3 +202,4 @@ public class InputDialogBox {
 * If everything ran you will be prompted with two windows one requesting your input and the other showing the input provided
     * ![](https://github.com/balart40/learning_java/blob/master/images/input_message_box.png)
     * ![](https://github.com/balart40/learning_java/blob/master/images/output_of_input_messagebox.png)
+<br \>
