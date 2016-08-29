@@ -100,6 +100,7 @@ import javax.swing.JOptionPane;
 <br \>
 
 ## error message dialog box
+* We will provide you the code, and basic instruction to create a error message dialog box
     * Below an example that can be found also in the github repo [here](https://github.com/balart40/learning_java/blob/master/basics/dialog_message_box.java)
     * Create a class then in the main code provide the following code
 ```java
