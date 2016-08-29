@@ -10,6 +10,8 @@
         * [1: creating a new hello world project](#1-a-new-hello-world-project): 
             * Creating a new project
             * hello world!
+        * [2:MESSAGE DIALOG BOXES](#message-dialog-boxes)
+            * ERROR MESSAGE
 <br />
 <br />
 <br />
@@ -75,3 +77,11 @@ System.out.println("Hellow World take me to your leader, you base belong to us")
     * ![](https://github.com/balart40/learning_java/blob/master/images/message_run.png)
     * Finally you will see at the bottom java console your program run results 
     * ![](https://github.com/balart40/learning_java/blob/master/images/program_ran.png)
+<br \>
+## message dialog boxes
+* You require to import the following library
+```javaç
+import javax.swing.JOptionPane;
+```
+* The syntax is decribe as shown below
+   * JOptionPane.showMessageDialog( component, menssage, title, message_type);
