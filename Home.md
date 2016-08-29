@@ -86,3 +86,19 @@ import javax.swing.JOptionPane;
 ```
 * The syntax is decribe as shown below
    * JOptionPane.showMessageDialog( component, menssage, title, message_type);
+   * Where
+       * component: visual component, or null
+       * message: string
+       * title: string that will appear at the title of the dialog message box
+       * message_type: int
+           * Values varies as follows:
+               * -1: PLAIN_MESSAGE 
+               *  0: ERROR_MESSAGE
+               *  1: INFORMATION_MESSAGE
+               *  2: WARNING_MESSAGE
+               *  3: QUESTION_MESSAGE
+    * Below an example that can be found also in the github repo [here]()
+    * Create a class then in the main code provide the following code
+```java
+
+```
