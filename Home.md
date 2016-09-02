@@ -15,6 +15,7 @@
             * [OUTPUT MESSAGE](#output-message-box)
             * [INPUT MESSAGE](#input-message-box)
             * [PLAYING WITH MESSAGE BOXES, STRINGS and BASIC ARITHMETICS](#playing-with-message-boxes-and-strings-and-basic-arithmetics)
+        * [Exceptions](exceptions)
 <br />
 <br />
 <br />
@@ -246,3 +247,8 @@ public class PracticeOne {
     * ![](https://github.com/balart40/learning_java/blob/master/images/input_year_practice_one.png)
     * ![](https://github.com/balart40/learning_java/blob/master/images/output_year_practice_one.png)
 <br \>
+
+## exceptions
+* Exception is derived from the class throwable
+    *![](https://github.com/balart40/learning_java/blob/master/images/exceptions-throwable.gif)
+
