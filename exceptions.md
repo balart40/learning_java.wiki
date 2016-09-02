@@ -76,7 +76,23 @@
             * [EventException
             * [FileSystemAlreadyExistsException           
             * [FileSystemNotFoundException
-            * [IllegalArgumentException
+            * [IllegalArgumentException](https://docs.oracle.com/javase/8/docs/api/java/lang/IllegalArgumentException.html)
+                * [IllegalChannelGroupException
+                * [IllegalCharsetNameException
+                * [IllegalFormatException
+                * [IllegalSelectorException
+                * [IllegalThreadStateException
+                * [InvalidKeyException
+                * [InvalidOpenTypeException
+                * [InvalidParameterException
+                * [InvalidPathException
+                * [KeyAlreadyExistsException
+                * [NumberFormatException](https://docs.oracle.com/javase/8/docs/api/java/lang/NumberFormatException.html)
+                * [PatternSyntaxException
+                * [ProviderMismatchException
+                * [UnresolvedAddressException
+                * [UnsupportedAddressTypeException
+                * [UnsupportedCharsetException
             * [IllegalMonitorStateException
             * [IllegalPathStateException
             * [IllegalStateException
