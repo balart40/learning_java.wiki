@@ -85,7 +85,31 @@
             * [IncompleteAnnotationException
             * [IndexOutOfBoundsException
             * [JMRuntimeException
-            * [LSException            * [MalformedParameterizedTypeException, MalformedParametersException, MirroredTypesException, MissingResourceException, NegativeArraySizeException, NoSuchElementException, NoSuchMechanismException, NullPointerException, ProfileDataException, ProviderException, ProviderNotFoundException, RasterFormatException, RejectedExecutionException, SecurityException, SystemException, TypeConstraintException, TypeNotPresentException, UncheckedIOException, UndeclaredThrowableException, UnknownEntityException, UnmodifiableSetException, UnsupportedOperationException, WebServiceException, WrongMethodTypeException
+            * [LSException
+            * [MalformedParameterizedTypeException
+            * [MalformedParametersException
+            * [MirroredTypesException
+            * [MissingResourceException
+            * [NegativeArraySizeException
+            * [NoSuchElementException
+            * [NoSuchMechanismException
+            * [NullPointerException](https://docs.oracle.com/javase/8/docs/api/java/lang/NullPointerException.html)
+            * [ProfileDataException
+            * [ProviderException
+            * [ProviderNotFoundException
+            * [RasterFormatException
+            * [RejectedExecutionException
+            * [SecurityException
+            * [SystemException
+            * [TypeConstraintException
+            * [TypeNotPresentException
+            * [UncheckedIOException
+            * [UndeclaredThrowableException
+            * [UnknownEntityException
+            * [UnmodifiableSetException
+            * [UnsupportedOperationException
+            * [WebServiceException
+            * [WrongMethodTypeException
         * [SAXException
         * [ScriptException
         * [ServerNotActiveException
