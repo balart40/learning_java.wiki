@@ -4,6 +4,7 @@
 
 * Exceptions table
 <br \>
+
 | Exception | Direct Know sub classes | 
 |-----------|-------------------------|
 |           |                         |
