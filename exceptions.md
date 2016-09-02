@@ -55,4 +55,23 @@
         * [PropertyVetoException
         * [ReflectiveOperationException
         * [RefreshFailedException
-        * [RemarshalException        * [RuntimeException, SAXException, ScriptException, ServerNotActiveException, SOAPException, SQLException, TimeoutException, TooManyListenersException, TransformerException, TransformException, UnmodifiableClassException, UnsupportedAudioFileException, UnsupportedCallbackException, UnsupportedFlavorException, UnsupportedLookAndFeelException, URIReferenceException, URISyntaxException, UserException, XAException, XMLParseException, XMLSignatureException, XMLStreamException, XPathException
+        * [RemarshalException        
+        * [RuntimeException
+        * [SAXException
+        * [ScriptException
+        * [ServerNotActiveException
+        * [SOAPException
+        * [SQLException
+        * [TimeoutException
+        * [TooManyListenersException
+        * [TransformerException
+        * [TransformException
+        * [UnmodifiableClassException
+        * [UnsupportedAudioFileException
+        * [UnsupportedCallbackException
+        * [UnsupportedFlavorException
+        * [UnsupportedLookAndFeelException
+        * [URIReferenceException
+        * [URISyntaxException
+        * [UserException
+        * [XAExceptionXMLParseException, XMLSignatureException, XMLStreamException, XPathException
