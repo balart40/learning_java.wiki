@@ -69,7 +69,23 @@
             * [CompletionException
             * [ConcurrentModificationException
             * [DataBindingException
-            * [DateTimeException, DOMException, EmptyStackException, EnumConstantNotPresentException, EventException, FileSystemAlreadyExistsException, FileSystemNotFoundException, IllegalArgumentException, IllegalMonitorStateException, IllegalPathStateException, IllegalStateException, IllformedLocaleException, ImagingOpException, IncompleteAnnotationException, IndexOutOfBoundsException, JMRuntimeException, LSException, MalformedParameterizedTypeException, MalformedParametersException, MirroredTypesException, MissingResourceException, NegativeArraySizeException, NoSuchElementException, NoSuchMechanismException, NullPointerException, ProfileDataException, ProviderException, ProviderNotFoundException, RasterFormatException, RejectedExecutionException, SecurityException, SystemException, TypeConstraintException, TypeNotPresentException, UncheckedIOException, UndeclaredThrowableException, UnknownEntityException, UnmodifiableSetException, UnsupportedOperationException, WebServiceException, WrongMethodTypeException
+            * [DateTimeException
+            * [DOMException
+            * [EmptyStackException
+            * [EnumConstantNotPresentException
+            * [EventException
+            * [FileSystemAlreadyExistsException           
+            * [FileSystemNotFoundException
+            * [IllegalArgumentException
+            * [IllegalMonitorStateException
+            * [IllegalPathStateException
+            * [IllegalStateException
+            * [IllformedLocaleException
+            * [ImagingOpException
+            * [IncompleteAnnotationException
+            * [IndexOutOfBoundsException
+            * [JMRuntimeException
+            * [LSException            * [MalformedParameterizedTypeException, MalformedParametersException, MirroredTypesException, MissingResourceException, NegativeArraySizeException, NoSuchElementException, NoSuchMechanismException, NullPointerException, ProfileDataException, ProviderException, ProviderNotFoundException, RasterFormatException, RejectedExecutionException, SecurityException, SystemException, TypeConstraintException, TypeNotPresentException, UncheckedIOException, UndeclaredThrowableException, UnknownEntityException, UnmodifiableSetException, UnsupportedOperationException, WebServiceException, WrongMethodTypeException
         * [SAXException
         * [ScriptException
         * [ServerNotActiveException
