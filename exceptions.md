@@ -56,7 +56,20 @@
         * [ReflectiveOperationException
         * [RefreshFailedException
         * [RemarshalException        
-        * [RuntimeException
+        * [RuntimeException](https://docs.oracle.com/javase/8/docs/api/java/lang/RuntimeException.html)
+            * [AnnotationTypeMismatchException
+            * [ArithmeticException
+            * [ArrayStoreException
+            * [BufferOverflowException
+            * [BufferUnderflowException
+            * [CannotRedoException
+            * [CannotUndoException
+            * [ClassCastException
+            * [CMMException
+            * [CompletionException
+            * [ConcurrentModificationException
+            * [DataBindingException
+            * [DateTimeException, DOMException, EmptyStackException, EnumConstantNotPresentException, EventException, FileSystemAlreadyExistsException, FileSystemNotFoundException, IllegalArgumentException, IllegalMonitorStateException, IllegalPathStateException, IllegalStateException, IllformedLocaleException, ImagingOpException, IncompleteAnnotationException, IndexOutOfBoundsException, JMRuntimeException, LSException, MalformedParameterizedTypeException, MalformedParametersException, MirroredTypesException, MissingResourceException, NegativeArraySizeException, NoSuchElementException, NoSuchMechanismException, NullPointerException, ProfileDataException, ProviderException, ProviderNotFoundException, RasterFormatException, RejectedExecutionException, SecurityException, SystemException, TypeConstraintException, TypeNotPresentException, UncheckedIOException, UndeclaredThrowableException, UnknownEntityException, UnmodifiableSetException, UnsupportedOperationException, WebServiceException, WrongMethodTypeException
         * [SAXException
         * [ScriptException
         * [ServerNotActiveException
@@ -74,4 +87,7 @@
         * [URIReferenceException
         * [URISyntaxException
         * [UserException
-        * [XAExceptionXMLParseException, XMLSignatureException, XMLStreamException, XPathException
+        * [XAExceptionXMLParseException
+        * [XMLSignatureException
+        * [XMLStreamException
+        * [XPathException
