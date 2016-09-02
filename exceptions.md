@@ -7,6 +7,5 @@
 
 | Exception | Direct Know sub classes | 
 |-----------|-------------------------|
-|           |                         |
-| Exception |                         |
+| [Exception](https://docs.oracle.com/javase/8/docs/api/java/lang/Exception.html) |                         |
 |           | [AclNotFoundException](https://docs.oracle.com/javase/8/docs/api/java/security/acl/AclNotFoundException.html)    |
