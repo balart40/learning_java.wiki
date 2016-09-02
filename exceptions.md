@@ -7,4 +7,5 @@
 | Exception | Direct Know sub classes | 
 |-----------|-------------------------|
 |           |                         |
-|-----------|-------------------------|
+| Exception |                         |
+|           | AclNotFoundException    |
