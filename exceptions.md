@@ -9,10 +9,4 @@
 |-----------|-------------------------|
 |           |                         |
 | Exception |                         |
-|           | AclNotFoundException    |
-
-| Tables        | Are           | Cool  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+|           | [AclNotFoundException](https://docs.oracle.com/javase/8/docs/api/java/security/acl/AclNotFoundException.html)    |
