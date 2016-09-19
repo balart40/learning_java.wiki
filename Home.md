@@ -261,7 +261,7 @@ public class PracticeOne {
     * In this example we included a way to see the whole inheritance from which the exception came from
     * that is you will be able to know from what type exception class the exception came from
     * You can also can fin the code below 
-´´´java
+```java
 public class ExceptionHandlerPractice {
 
 	public static void main(String[] args) {
@@ -284,5 +284,6 @@ public class ExceptionHandlerPractice {
 	}
 
 }
-´´´
+```
 * The result should throw something in the console as shown below:
+    * ![](https://github.com/balart40/learning_java/blob/master/images/exception_inheritance.png)
