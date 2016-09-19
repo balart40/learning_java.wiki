@@ -249,6 +249,6 @@ public class PracticeOne {
 <br \>
 
 ## exceptions
-* Exception is derived from the class throwable
+* Exception are derived from the class throwable
     * Detailed Exception wiki [here](https://github.com/balart40/learning_java/wiki/exceptions)
     *![](https://github.com/balart40/learning_java/blob/master/images/exceptions-throwable.gif)
