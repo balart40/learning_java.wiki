@@ -9,7 +9,7 @@
     * Labs 
         * [1: creating a new hello world project](#1-a-new-hello-world-project): 
             * [Creating a new project](#creating-a-new-java-project)
-            * hello world!
+            * [hello world!](#hello-world)
         * [2: message dialog boxes](#message-dialog-boxes)
             * [ERROR MESSAGE](#error-message-dialog-box)
             * [OUTPUT MESSAGE](#output-message-box)
@@ -64,12 +64,15 @@
     * ![](https://github.com/balart40/learning_java/blob/master/images/defining_javaproject.png)
     * After clicking finish you should have the project template created
     * ![](https://github.com/balart40/learning_java/blob/master/images/project_created_raw.png)
+## hello world
+* Creating a hello world class
     * Now for our first program we will need to create a class therefore
     * Click on File->New->Class
     * ![](https://github.com/balart40/learning_java/blob/master/images/create_a_new_class.png)
     * Configure the class as shown below
     * ![](https://github.com/balart40/learning_java/blob/master/images/defining_new_class.png)
     * And now a code template will be generated now we only need to add the following line in the main code
+    * You can find the source code in the git repo at: [here](https://github.com/balart40/learning_java/blob/master/basics/hello_world.java)
 ```java
 System.out.println("Hellow World take me to your leader, you base belong to us");
 ```
