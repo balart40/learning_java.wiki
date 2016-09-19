@@ -64,6 +64,8 @@
     * ![](https://github.com/balart40/learning_java/blob/master/images/defining_javaproject.png)
     * After clicking finish you should have the project template created
     * ![](https://github.com/balart40/learning_java/blob/master/images/project_created_raw.png)
+<br />
+
 ## hello world
 * Creating a hello world class
     * Now for our first program we will need to create a class therefore
