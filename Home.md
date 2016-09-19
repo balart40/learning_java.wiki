@@ -7,8 +7,8 @@
         * [Java JDK 8](#java-jdk-8)
         * [Eclipse Neon](#eclipse-neon)
     * Labs 
-        * [1: creating a new hello world project](#creating-a-new-java-project): 
-            * [Creating a new project](#creating-a-new-java-project)
+        * [1: Creating a new project](#creating-a-new-java-project): 
+            * [creating a new hello world project](#creating-a-new-hello-world-project)
             * [hello world!](#hello-world)
         * [2: message dialog boxes](#message-dialog-boxes)
             * [ERROR MESSAGE](#error-message-dialog-box)
@@ -55,6 +55,7 @@
 <br />
 
 ## creating a new java project
+## creating a new hello world project
 * Creating a new project: Hello World!
     * First click in File->New->Project
     * ![](https://github.com/balart40/learning_java/blob/master/images/creating_new_java_project.png)
