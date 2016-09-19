@@ -15,7 +15,7 @@
             * [OUTPUT MESSAGE](#output-message-box)
             * [INPUT MESSAGE](#input-message-box)
             * [PLAYING WITH MESSAGE BOXES, STRINGS and BASIC ARITHMETICS](#playing-with-message-boxes-and-strings-and-basic-arithmetics)
-        * [Exceptions](#exceptions)
+        * [3: Exceptions](#exceptions)
 <br />
 <br />
 <br />
