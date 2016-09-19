@@ -257,3 +257,32 @@ public class PracticeOne {
 * Exception are derived from the class throwable
     * Detailed Exception wiki [here](https://github.com/balart40/learning_java/wiki/exceptions)
     *![](https://github.com/balart40/learning_java/blob/master/images/exceptions-throwable.gif)
+    * You can find an example of an exception handler at: [here](https://github.com/balart40/learning_java/blob/master/basics/exceptionhandler.java)
+    * In this example we included a way to see the whole inheritance from which the exception came from
+    * that is you will be able to know from what type exception class the exception came from
+    * You can also can fin the code below 
+´´´java
+public class ExceptionHandlerPractice {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+		String estaturaStr ="1.89m";
+		// taken from http://stackoverflow.com/questions/7586305/how-to-know-which-exception-is-thrown
+		try {
+			float estatura = Float.parseFloat(estaturaStr);
+			} catch (RuntimeException estatura){
+			   System.out.println(estatura.getClass().getName());
+			   // taken from http://stackoverflow.com/questions/5679254/all-super-classes-of-a-class
+			   System.out.println("Getting all supper classes\n");
+			   Class C = estatura.getClass();
+			   while (C!=null){
+				   System.out.println(C.getName());
+				   C = C.getSuperclass();
+			   }
+			}
+	}
+
+}
+´´´
+* The result should throw something in the console as shown below:
