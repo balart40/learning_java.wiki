@@ -8,7 +8,7 @@
         * [Eclipse Neon](#eclipse-neon)
     * Labs 
         * [1: creating a new hello world project](#1-a-new-hello-world-project): 
-            * Creating a new project
+            * [Creating a new project](#creating-a-new-java-project)
             * hello world!
         * [2: message dialog boxes](#message-dialog-boxes)
             * [ERROR MESSAGE](#error-message-dialog-box)
@@ -54,7 +54,7 @@
     * ![](https://github.com/balart40/learning_java/blob/master/images/eclipse_ide_raw_noting.png)
 <br />
 
-## 1 a new hello world project
+## creating a new java project
 * Creating a new project: Hello World!
     * First click in File->New->Project
     * ![](https://github.com/balart40/learning_java/blob/master/images/creating_new_java_project.png)
